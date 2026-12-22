@@ -175,7 +175,7 @@ torch-c-dlpack-ext==0.1.5
 torchaudio==2.11.0
 torchvision==0.26.0
 tqdm==4.70.0
-transformers==5.16.1
+transformers==5.25.0
 triton==3.6.0
 truststore==0.10.4
 typer==0.27.2
